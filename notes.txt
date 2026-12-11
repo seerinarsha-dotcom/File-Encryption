@@ -1,0 +1,4 @@
+File Protection Utility - test file
+This text file is used to check that encryption and decryption
+restore the exact original bytes. Line endings and spacing matter.
+Last line: the quick brown fox jumps over the lazy dog.
